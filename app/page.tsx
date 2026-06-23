@@ -222,6 +222,18 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+
+      {/* <!-- ProvidiusTech Webchat Widget --> */}
+<script 
+  src="/widget.js"
+  data-org-id="80537e55-746d-4186-927a-48834418765f"
+  data-color="#14A085"
+  data-bot-name="Support"
+  data-greeting="Hi! How can we help you today?"
+  data-position="right">
+</script>
+
     </main>
   );
 }
